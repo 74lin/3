@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>止谣于视 | 真实性辩证</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #F5F5F7;
+            --text-color: #1D1D1F;
+            --accent-color: #0055FF;
+        }
+        body {
+            font-family: 'Inter', "Microsoft YaHei", "PingFang SC", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+        .neo-shadow {
+            box-shadow: 8px 8px 0px 0px #1D1D1F;
+        }
+        .neo-shadow-sm {
+            box-shadow: 4px 4px 0px 0px #1D1D1F;
+        }
+        .neo-shadow-hover:hover {
+            box-shadow: 12px 12px 0px 0px #1D1D1F;
+            transform: translate(-4px, -4px);
+        }
+        .active-press:active {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0px 0px #1D1D1F;
+        }
+        /* 移动端滚动优化 */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        /* 响应式字体调整 */
+        @media (max-width: 640px) {
+            .heading-massive {
+                font-size: 2.5rem;
+                line-height: 1;
+            }
+        }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.2.3",
+    "react-dom/client": "https://esm.sh/react-dom@19.2.3/client",
+    "@google/genai": "https://esm.sh/@google/genai@1.38.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="index.tsx"></script>
+</body>
+</html>
